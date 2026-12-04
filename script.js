@@ -440,7 +440,7 @@ function displayGames() {
 
 /* ==========================================
    GAME DETAILS POPUP
-===================================
+===================================*/
 function openGameDetails(gameId) {
 
     const game = games.find(item => item.id === gameId);
