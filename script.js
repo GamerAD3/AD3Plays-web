@@ -1,7 +1,7 @@
 /* ==========================================
-   AD3PLAYS - GAME DATABASE
+   AD3PLAYS - COMPLETE GAME DATABASE
 ========================================== */
-alert("AD3Plays JavaScript is working!");
+
 const games = [
 
     {
@@ -11,30 +11,13 @@ const games = [
         icon: "⛏️",
         developer: "Mojang Studios",
         type: "Sandbox / Survival",
-        description:
-            "Minecraft is a sandbox game focused on building, exploration, creativity and survival. Players explore procedurally generated worlds, collect resources, craft equipment and construct almost anything they can imagine.",
-        gameplay:
-            "Players explore different biomes, mine resources, craft tools, build structures and encounter creatures. Survival mode requires managing health and hunger, while Creative mode provides unlimited resources for building.",
-        features: [
-            "Creative and Survival modes",
-            "Procedurally generated worlds",
-            "Mining and crafting",
-            "Building and construction",
-            "Multiplayer gameplay",
-            "Exploration and adventure"
-        ],
-        playerOpinion:
-            "Minecraft is an incredibly flexible game. Its biggest strength is freedom: you can spend hours building, exploring caves, surviving or simply creating your own world.",
-        pros: [
-            "Almost unlimited creative possibilities",
-            "Interesting exploration",
-            "Many ways to play"
-        ],
-        cons: [
-            "Can feel directionless without personal goals",
-            "Some activities require considerable grinding"
-        ],
-        personalNote: "Add your favourite Minecraft world or achievement here.",
+        description: "Minecraft is a sandbox game focused on creativity, exploration, construction and survival.",
+        gameplay: "Explore procedurally generated worlds, collect resources, craft tools, build structures and survive against hostile creatures.",
+        features: ["Creative Mode", "Survival Mode", "Mining and Crafting", "Multiplayer", "Exploration", "Building"],
+        pros: ["Almost unlimited creativity", "Interesting exploration", "Multiple ways to play"],
+        cons: ["Can feel directionless", "Some activities require grinding"],
+        playerOpinion: "Minecraft offers enormous freedom. Building, exploring and surviving make every world a different experience.",
+        personalNote: "Add your favourite Minecraft world here.",
         status: "Not specified"
     },
 
@@ -45,30 +28,13 @@ const games = [
         icon: "🏰",
         developer: "Supercell",
         type: "Base Building / Strategy",
-        description:
-            "Clash of Clans is a strategy game in which players build villages, train armies, defend their bases and attack other players.",
-        gameplay:
-            "Players collect resources, upgrade buildings, train troops and design defensive layouts. Clan activities and multiplayer battles add another layer of strategy.",
-        features: [
-            "Village construction",
-            "Army training",
-            "Clan Wars",
-            "Hero upgrades",
-            "Multiplayer attacks",
-            "Base defence"
-        ],
-        playerOpinion:
-            "The combination of base design and attack planning makes this game satisfying. Improving a village takes patience, and successful attacks require strategy rather than simply sending every troop at once.",
-        pros: [
-            "Long-term progression",
-            "Strategic battles",
-            "Strong clan features"
-        ],
-        cons: [
-            "Upgrades can take time",
-            "Progress may involve repetitive resource collection"
-        ],
-        personalNote: "Add your Town Hall level and favourite army composition here.",
+        description: "A strategy game where players construct villages, train armies and battle other players.",
+        gameplay: "Collect resources, upgrade buildings, train troops, defend your village and participate in Clan Wars.",
+        features: ["Village Building", "Clan Wars", "Army Training", "Hero Upgrades", "Base Defence"],
+        pros: ["Long-term progression", "Strategic battles", "Clan activities"],
+        cons: ["Upgrades take time", "Resource collection can become repetitive"],
+        playerOpinion: "The combination of village development and attack planning makes this a satisfying strategy experience.",
+        personalNote: "Add your Town Hall level here.",
         status: "Not specified"
     },
 
@@ -79,30 +45,13 @@ const games = [
         icon: "♟️",
         developer: "Multiple publishers",
         type: "Board Game / Strategy",
-        description:
-            "Chess is a two-player strategy board game played on an eight-by-eight board. Each player controls sixteen pieces and aims to checkmate the opponent's king.",
-        gameplay:
-            "Players take turns moving their pieces according to specific rules. Success depends on tactics, positional understanding, planning and anticipating the opponent's moves.",
-        features: [
-            "Two-player competition",
-            "Opening strategies",
-            "Tactical combinations",
-            "Checkmate puzzles",
-            "Classical and rapid formats",
-            "Online multiplayer in supported versions"
-        ],
-        playerOpinion:
-            "Chess is easy to start but extremely difficult to master. Every match presents a different problem, making it a great game for strategic thinking.",
-        pros: [
-            "Deep strategic gameplay",
-            "Quick matches are possible",
-            "Encourages logical thinking"
-        ],
-        cons: [
-            "Can have a steep learning curve",
-            "Strong opponents can be challenging"
-        ],
-        personalNote: "Add your rating, favourite opening and best match here.",
+        description: "A two-player strategy board game in which players aim to checkmate the opponent's king.",
+        gameplay: "Move pieces according to their rules, plan attacks, defend positions and anticipate the opponent's moves.",
+        features: ["Two-player Battles", "Opening Strategies", "Tactical Puzzles", "Checkmate", "Online Play"],
+        pros: ["Deep strategic gameplay", "Encourages logical thinking", "Highly replayable"],
+        cons: ["Steep learning curve", "Strong opponents can be challenging"],
+        playerOpinion: "Easy to learn but extremely difficult to master. Every match offers a new challenge.",
+        personalNote: "Add your chess rating here.",
         status: "Not specified"
     },
 
@@ -113,30 +62,13 @@ const games = [
         icon: "🔫",
         developer: "Miniclip",
         type: "2D Multiplayer Shooter",
-        description:
-            "Mini Militia is a fast-paced 2D multiplayer combat game featuring cartoon-style soldiers, jetpacks and weapons.",
-        gameplay:
-            "Players move through side-view maps, use jetpacks to navigate the battlefield and fight opponents with different weapons.",
-        features: [
-            "2D combat",
-            "Jetpack movement",
-            "Different weapons",
-            "Multiplayer battles",
-            "Multiple maps",
-            "Fast-paced action"
-        ],
-        playerOpinion:
-            "The jetpack movement makes the gameplay distinctive. Matches can become chaotic very quickly, which is part of its appeal.",
-        pros: [
-            "Quick and exciting matches",
-            "Distinctive movement system",
-            "Easy to understand controls"
-        ],
-        cons: [
-            "Matches can become chaotic",
-            "Competitive balance depends on the version and mode"
-        ],
-        personalNote: "Add your favourite weapon and best match here.",
+        description: "A fast-paced 2D combat game featuring cartoon soldiers, jetpacks and different weapons.",
+        gameplay: "Fly using jetpacks, navigate maps and fight opponents using different weapons.",
+        features: ["Jetpack Movement", "Multiplayer", "Weapons", "Multiple Maps", "2D Combat"],
+        pros: ["Fast-paced matches", "Distinctive movement", "Easy controls"],
+        cons: ["Matches can become chaotic", "Competitive balance varies"],
+        playerOpinion: "The jetpack movement gives this shooter its distinctive personality.",
+        personalNote: "Add your favourite weapon here.",
         status: "Not specified"
     },
 
@@ -147,30 +79,13 @@ const games = [
         icon: "⚔️",
         developer: "Touch Foo",
         type: "Action / Platform Adventure",
-        description:
-            "Swordigo is a side-scrolling action-adventure game that combines platforming, exploration, sword combat and fantasy elements.",
-        gameplay:
-            "Players travel through different environments, fight enemies, discover equipment and improve their character while progressing through the adventure.",
-        features: [
-            "Side-scrolling exploration",
-            "Sword-based combat",
-            "Fantasy environments",
-            "Equipment upgrades",
-            "Platforming challenges",
-            "Boss encounters"
-        ],
-        playerOpinion:
-            "Swordigo has an enjoyable adventure structure. Exploring new areas and finding stronger equipment gives the journey a satisfying sense of progression.",
-        pros: [
-            "Interesting exploration",
-            "Accessible combat",
-            "Good sense of progression"
-        ],
-        cons: [
-            "Some platforming sections can be challenging",
-            "The gameplay is more linear than an open-world game"
-        ],
-        personalNote: "Add your favourite level or boss here.",
+        description: "A fantasy action-adventure game combining exploration, sword combat and platforming.",
+        gameplay: "Travel through different environments, defeat enemies, discover equipment and improve your character.",
+        features: ["Sword Combat", "Fantasy Worlds", "Exploration", "Equipment Upgrades", "Boss Battles"],
+        pros: ["Enjoyable exploration", "Good progression", "Accessible combat"],
+        cons: ["Some platforming sections are difficult", "Mostly linear progression"],
+        playerOpinion: "A satisfying adventure with enjoyable exploration and character progression.",
+        personalNote: "Add your favourite boss here.",
         status: "Not specified"
     },
 
@@ -180,31 +95,14 @@ const games = [
         category: "Action",
         icon: "🥷",
         developer: "Black Panther",
-        type: "Action / Platformer",
-        description:
-            "Ninja Arashi is a 2D action-platformer in which players control a ninja navigating dangerous environments, defeating enemies and avoiding traps.",
-        gameplay:
-            "Players jump across platforms, use ninja abilities, fight enemies and overcome traps while progressing through challenging levels.",
-        features: [
-            "2D platforming",
-            "Ninja combat",
-            "Traps and obstacles",
-            "Different environments",
-            "Character progression",
-            "Challenging levels"
-        ],
-        playerOpinion:
-            "The combination of precise jumping, enemy encounters and traps makes the game engaging. Timing is important, especially in difficult sections.",
-        pros: [
-            "Challenging platforming",
-            "Distinctive ninja theme",
-            "Good action pacing"
-        ],
-        cons: [
-            "Some sections require repeated attempts",
-            "Precision is important"
-        ],
-        personalNote: "Add your favourite level and progress here.",
+        type: "Action Platformer",
+        description: "A 2D ninja action game featuring dangerous environments, enemies and deadly traps.",
+        gameplay: "Jump across platforms, use ninja abilities, fight enemies and overcome traps.",
+        features: ["Ninja Combat", "Platforming", "Traps", "Different Environments", "Challenging Levels"],
+        pros: ["Challenging gameplay", "Distinctive ninja theme", "Good action pacing"],
+        cons: ["Some levels require repeated attempts", "Precision is important"],
+        playerOpinion: "The traps and platforming challenges make the game engaging.",
+        personalNote: "Add your favourite level here.",
         status: "Not specified"
     },
 
@@ -214,31 +112,65 @@ const games = [
         category: "Action",
         icon: "🥷",
         developer: "Black Panther",
-        type: "Action / Platformer",
-        description:
-            "Ninja Arashi 2 is the sequel to Ninja Arashi. It continues the side-scrolling ninja adventure with additional environments, enemies and combat challenges.",
-        gameplay:
-            "Players fight through dangerous stages, use ninja abilities, avoid traps and develop their character while progressing through the story.",
-        features: [
-            "Side-scrolling action",
-            "Ninja abilities",
-            "Combat and traps",
-            "Multiple stages",
-            "Character upgrades",
-            "Boss challenges"
-        ],
-        playerOpinion:
-            "The sequel builds on the original formula with more challenges. It is particularly enjoyable for players who like difficult platforming and action.",
-        pros: [
-            "More ninja action",
-            "Challenging stages",
-            "Progression system"
-        ],
-        cons: [
-            "Difficulty can be demanding",
-            "Some encounters require trial and error"
-        ],
-        personalNote: "Add your experience with the sequel here.",
+        type: "Action Platformer",
+        description: "The sequel to Ninja Arashi, continuing its ninja adventure with additional stages and challenges.",
+        gameplay: "Fight enemies, avoid traps, use ninja abilities and progress through dangerous stages.",
+        features: ["Side-scrolling Action", "Ninja Abilities", "Character Upgrades", "Traps", "Boss Challenges"],
+        pros: ["More ninja action", "Challenging stages", "Character progression"],
+        cons: ["Demanding difficulty", "Some encounters require trial and error"],
+        playerOpinion: "A good continuation of the original ninja adventure.",
+        personalNote: "Add your experience here.",
+        status: "Not specified"
+    },
+
+    {
+        id: "ninja-rush-1",
+        name: "Ninja Rush 1",
+        category: "Action",
+        icon: "🥷",
+        developer: "To be verified",
+        type: "Ninja Action",
+        description: "The first Ninja Rush entry in your gaming collection.",
+        gameplay: "Add the specific gameplay details of the version you played.",
+        features: ["Ninja Theme", "Action Gameplay", "Challenges"],
+        pros: ["Ninja-themed experience"],
+        cons: ["Game-specific details need verification"],
+        playerOpinion: "Sample opinion: A ninja-themed action game for players who enjoy fast-paced challenges.",
+        personalNote: "Add your experience here.",
+        status: "Not specified"
+    },
+
+    {
+        id: "ninja-rush-2",
+        name: "Ninja Rush 2",
+        category: "Action",
+        icon: "🥷",
+        developer: "To be verified",
+        type: "Ninja Action",
+        description: "The second Ninja Rush entry in your collection.",
+        gameplay: "Add the gameplay details of the specific version you played.",
+        features: ["Ninja Theme", "Action Gameplay", "Challenges"],
+        pros: ["Ninja-themed experience"],
+        cons: ["Game-specific details need verification"],
+        playerOpinion: "Sample opinion: A continuation of the Ninja Rush collection.",
+        personalNote: "Add your experience here.",
+        status: "Not specified"
+    },
+
+    {
+        id: "ninja-rush-3",
+        name: "Ninja Rush 3",
+        category: "Action",
+        icon: "🥷",
+        developer: "To be verified",
+        type: "Ninja Action",
+        description: "The third Ninja Rush entry in your collection.",
+        gameplay: "Add the gameplay details of the specific version you played.",
+        features: ["Ninja Theme", "Action Gameplay", "Challenges"],
+        pros: ["Ninja-themed experience"],
+        cons: ["Game-specific details need verification"],
+        playerOpinion: "Sample opinion: Another entry in the Ninja Rush collection.",
+        personalNote: "Add your experience here.",
         status: "Not specified"
     },
 
@@ -248,31 +180,14 @@ const games = [
         category: "Sports",
         icon: "🎱",
         developer: "Miniclip",
-        type: "Sports / Billiards",
-        description:
-            "8 Ball Pool is a digital billiards game based on the traditional eight-ball pool format. Players compete to pocket their assigned balls before sinking the black eight ball legally.",
-        gameplay:
-            "Players aim and control the cue stick, choose shot power and angle, and plan their turns to pocket balls while following pool rules.",
-        features: [
-            "Eight-ball pool matches",
-            "Online multiplayer",
-            "Tournaments",
-            "Cue customisation",
-            "Different tables",
-            "Competitive progression"
-        ],
-        playerOpinion:
-            "It is a simple concept with plenty of room for skill. Positioning the cue ball and planning the next shot are just as important as pocketing the current ball.",
-        pros: [
-            "Easy to understand",
-            "Competitive multiplayer",
-            "Short matches"
-        ],
-        cons: [
-            "Precision takes practice",
-            "Online competition can be demanding"
-        ],
-        personalNote: "Add your highest coins, level or tournament result here.",
+        type: "Billiards",
+        description: "A digital billiards game based on traditional eight-ball pool.",
+        gameplay: "Aim your cue, control shot power and pocket your assigned balls before legally sinking the eight ball.",
+        features: ["Online Multiplayer", "Tournaments", "Cue Customisation", "Different Tables"],
+        pros: ["Easy to understand", "Competitive multiplayer", "Short matches"],
+        cons: ["Precision takes practice", "Online competition can be demanding"],
+        playerOpinion: "Positioning the cue ball and planning the next shot are just as important as pocketing balls.",
+        personalNote: "Add your highest level here.",
         status: "Not specified"
     },
 
@@ -282,31 +197,14 @@ const games = [
         category: "Horror",
         icon: "👻",
         developer: "Skytec Games",
-        type: "Multiplayer Horror / Survival",
-        description:
-            "Horrorfield is an asymmetric multiplayer horror game. Players take part in survival encounters involving survivors and a dangerous killer.",
-        gameplay:
-            "Depending on the role, players try to survive and escape or hunt down the other participants. Cooperation, awareness and timing are important.",
-        features: [
-            "Asymmetric multiplayer",
-            "Survival gameplay",
-            "Horror atmosphere",
-            "Different character roles",
-            "Stealth and escape",
-            "Online matches"
-        ],
-        playerOpinion:
-            "The difference between playing as a survivor and playing as the killer creates two distinct experiences. Teamwork is especially important for survivors.",
-        pros: [
-            "Different roles",
-            "Suspenseful atmosphere",
-            "Multiplayer interaction"
-        ],
-        cons: [
-            "Matchmaking and balance can affect matches",
-            "Repeated matches may feel familiar"
-        ],
-        personalNote: "Add your favourite character and memorable match here.",
+        type: "Multiplayer Horror",
+        description: "An asymmetric multiplayer horror game featuring survivors and a dangerous killer.",
+        gameplay: "Depending on your role, survive and escape or hunt down the other players.",
+        features: ["Asymmetric Multiplayer", "Survival", "Stealth", "Different Roles", "Horror Atmosphere"],
+        pros: ["Different character roles", "Suspenseful atmosphere", "Teamwork"],
+        cons: ["Matchmaking can affect games", "Repeated matches may feel familiar"],
+        playerOpinion: "Playing as a survivor and playing as the killer offer different experiences.",
+        personalNote: "Add your favourite character here.",
         status: "Not specified"
     },
 
@@ -317,31 +215,14 @@ const games = [
         icon: "🚆",
         developer: "SYBO",
         type: "Endless Runner",
-        description:
-            "Subway Surfers is an endless-running game in which players dash through railway tracks while escaping a pursuing inspector and avoiding obstacles.",
-        gameplay:
-            "Players swipe to change lanes, jump over obstacles, slide beneath barriers and collect coins. The run continues until the player collides with an obstacle or is caught.",
-        features: [
-            "Endless running",
-            "Three-lane movement",
-            "Coin collection",
-            "Hoverboards",
-            "Character collection",
-            "Power-ups and missions"
-        ],
-        playerOpinion:
-            "Subway Surfers is easy to pick up but becomes increasingly challenging as the run continues. Improving a high score requires concentration and quick reactions.",
-        pros: [
-            "Simple controls",
-            "Fast-paced gameplay",
-            "Replayable runs"
-        ],
-        cons: [
-            "Runs can become repetitive",
-            "Long-distance scores require practice"
-        ],
-        personalNote: "My highest score: NOT ENTERED YET. Edit this when you know your record.",
-        status: "Personal high score not entered"
+        description: "An endless-running game where players escape a pursuing inspector while navigating railway tracks.",
+        gameplay: "Swipe to change lanes, jump over obstacles, slide beneath barriers and collect coins.",
+        features: ["Endless Running", "Coin Collection", "Hoverboards", "Power-ups", "Character Collection"],
+        pros: ["Simple controls", "Fast-paced gameplay", "Highly replayable"],
+        cons: ["Runs can become repetitive", "High scores require practice"],
+        playerOpinion: "An easy game to start but increasingly challenging as the run continues.",
+        personalNote: "Personal high score: NOT ENTERED YET.",
+        status: "High score not entered"
     },
 
     {
@@ -350,31 +231,14 @@ const games = [
         category: "Action",
         icon: "🚗",
         developer: "Apex Designs",
-        type: "Action / Open-World Style",
-        description:
-            "Payback 2 is an action game featuring varied missions and events, including vehicle combat, races, gang battles and other chaotic challenges.",
-        gameplay:
-            "Players participate in different event types, drive vehicles, use weapons and complete objectives across varied environments.",
-        features: [
-            "Campaign missions",
-            "Vehicle battles",
-            "Racing events",
-            "Gang battles",
-            "Custom events",
-            "Multiple game modes"
-        ],
-        playerOpinion:
-            "Payback 2 is entertaining because it mixes several styles of action. The variety of events keeps the gameplay from feeling limited to one activity.",
-        pros: [
-            "Variety of event types",
-            "Fast-paced action",
-            "Vehicle and combat gameplay"
-        ],
-        cons: [
-            "Some events can feel chaotic",
-            "Controls may take practice"
-        ],
-        personalNote: "I have completed this game. Add your favourite mission or completion memory here.",
+        type: "Action / Vehicle Combat",
+        description: "An action game featuring vehicle battles, races, gang fights and different missions.",
+        gameplay: "Drive vehicles, participate in combat events, complete objectives and explore different event environments.",
+        features: ["Campaign", "Vehicle Battles", "Racing", "Gang Battles", "Custom Events"],
+        pros: ["Variety of events", "Fast-paced action", "Different gameplay modes"],
+        cons: ["Some events feel chaotic", "Controls take practice"],
+        playerOpinion: "The variety of events makes Payback 2 entertaining and keeps gameplay interesting.",
+        personalNote: "I have completed this game. Add your favourite mission here.",
         status: "COMPLETED"
     },
 
@@ -385,29 +249,12 @@ const games = [
         icon: "🎯",
         developer: "Innerloop Studios",
         type: "Tactical / Stealth Shooter",
-        description:
-            "Project IGI: I'm Going In is a first-person tactical shooter. It follows an agent undertaking military-style missions involving infiltration, intelligence gathering and combat.",
-        gameplay:
-            "Players navigate mission environments, use firearms and equipment, observe enemy positions and complete objectives. Stealth and planning can be important.",
-        features: [
-            "First-person perspective",
-            "Mission-based campaign",
-            "Stealth elements",
-            "Large environments",
-            "Military equipment",
-            "Objective-based gameplay"
-        ],
-        playerOpinion:
-            "Project IGI is memorable for its mission-based approach. It rewards careful observation and planning rather than treating every situation as a straightforward firefight.",
-        pros: [
-            "Memorable missions",
-            "Tactical gameplay",
-            "Atmospheric environments"
-        ],
-        cons: [
-            "Older graphics and controls",
-            "Some missions can be unforgiving"
-        ],
+        description: "Project IGI: I'm Going In is a first-person tactical shooter involving military-style missions.",
+        gameplay: "Infiltrate mission environments, gather intelligence, observe enemy positions and complete objectives.",
+        features: ["First-person Gameplay", "Stealth", "Mission Campaign", "Military Equipment", "Large Environments"],
+        pros: ["Memorable missions", "Tactical gameplay", "Atmospheric environments"],
+        cons: ["Older graphics and controls", "Some missions are unforgiving"],
+        playerOpinion: "The game rewards observation and planning rather than rushing into every encounter.",
         personalNote: "Add your favourite mission here.",
         status: "Not specified"
     },
@@ -418,66 +265,32 @@ const games = [
         category: "Shooter",
         icon: "🔫",
         developer: "Sega",
-        type: "Rail Shooter",
-        description:
-            "Virtua Cop 2 is an arcade-style light-gun shooter. The player follows a guided route through environments and shoots hostile targets while avoiding innocent characters.",
-        gameplay:
-            "The game moves the player along a predetermined path. Players aim at targets, react quickly and progress through stages while managing ammunition and reloads.",
-        features: [
-            "Arcade shooting",
-            "Guided movement",
-            "Multiple stages",
-            "Quick reaction challenges",
-            "Boss encounters",
-            "Classic arcade presentation"
-        ],
-        playerOpinion:
-            "Virtua Cop 2 has the straightforward appeal of an arcade shooter. Its focus on aiming and reaction time makes it easy to understand and fun to revisit.",
-        pros: [
-            "Simple arcade gameplay",
-            "Quick action",
-            "Classic presentation"
-        ],
-        cons: [
-            "Limited movement freedom",
-            "Older arcade design"
-        ],
+        type: "Arcade Rail Shooter",
+        description: "A classic arcade light-gun shooter featuring guided movement and fast target shooting.",
+        gameplay: "Follow a predetermined route, aim at targets, react quickly and progress through different stages.",
+        features: ["Arcade Shooting", "Multiple Stages", "Quick Reactions", "Boss Encounters"],
+        pros: ["Simple arcade gameplay", "Quick action", "Classic presentation"],
+        cons: ["Limited movement freedom", "Older arcade design"],
+        playerOpinion: "A straightforward arcade shooter with an emphasis on aiming and reaction time.",
         personalNote: "Add your favourite stage here.",
         status: "Not specified"
     },
 
     {
         id: "gta",
-        name: "Grand Theft Auto (GTA)",
+        name: "Grand Theft Auto",
         category: "Action",
         icon: "🚘",
         developer: "Rockstar Games",
         type: "Open-World Action",
-        description:
-            "Grand Theft Auto is a series of open-world action games. Depending on the title, players explore large cities, follow story missions, drive vehicles and take part in various activities.",
-        gameplay:
-            "The specific gameplay depends on the GTA instalment. Many entries combine exploration, driving, missions, character progression and an open-world environment.",
-        features: [
-            "Open-world environments",
-            "Story-driven missions",
-            "Vehicle driving",
-            "Exploration",
-            "Side activities",
-            "Varied characters and settings"
-        ],
-        playerOpinion:
-            "The main attraction of GTA is the freedom to explore and interact with a detailed world beyond the main story. The missions provide structure, while free exploration offers variety.",
-        pros: [
-            "Large explorable worlds",
-            "Varied missions",
-            "Strong storytelling in many entries"
-        ],
-        cons: [
-            "Different instalments have different features",
-            "Some missions can be challenging"
-        ],
-        personalNote: "Specify which GTA title you played and add your favourite mission.",
-        status: "Specific GTA title not specified"
+        description: "The Grand Theft Auto series features open-world environments, story missions, vehicles and exploration.",
+        gameplay: "Explore cities, drive vehicles, complete missions and participate in different activities. Exact features depend on the instalment.",
+        features: ["Open World", "Story Missions", "Vehicles", "Exploration", "Side Activities"],
+        pros: ["Large environments", "Varied missions", "Freedom to explore"],
+        cons: ["Features vary between instalments", "Some missions can be challenging"],
+        playerOpinion: "The freedom to explore beyond the main storyline is one of the series' biggest attractions.",
+        personalNote: "Specify which GTA instalment you played.",
+        status: "Specific title not specified"
     },
 
     {
@@ -486,293 +299,483 @@ const games = [
         category: "Strategy",
         icon: "🌍",
         developer: "Ndemic Creations",
-        type: "Strategy / Political-Military Simulation",
-        description:
-            "Rebel Inc. is a strategy simulation in which players attempt to stabilise a region after a conflict. They must balance civilian needs, governance, security and military operations.",
-        gameplay:
-            "Players invest in initiatives, improve infrastructure, manage public support and deploy security forces while resn class="detail-section">
+        type: "Strategy Simulation",
+        description: "A strategy simulation about stabilising a region after conflict by balancing civilian needs, governance and security.",
+        gameplay: "Invest in initiatives, improve infrastructure, manage public support and deploy security forces while responding to instability.",
+        features: ["Regional Stabilisation", "Governance", "Military Strategy", "Infrastructure", "Multiple Scenarios"],
+        pros: ["Interesting strategic decisions", "Multiple systems to manage", "Replayability"],
+        cons: ["Complex balancing", "Can be challenging for beginners"],
+        playerOpinion: "The challenge of balancing security and civilian support makes this a distinctive strategy game.",
+        personalNote: "Add your favourite scenario here.",
+        status: "Not specified"
+    },
 
-                <h3>Main Features</h3>
+    {
+        id: "viking-rise",
+        name: "Viking Rise: Valhalla",
+        category: "Strategy",
+        icon: "⚔️",
+        developer: "IGG",
+        type: "Strategy / Base Building",
+        description: "A Viking-themed strategy game involving settlement development, resource management and battles.",
+        gameplay: "Develop settlements, gather resources, recruit heroes and build military strength.",
+        features: ["Viking Theme", "Settlement Building", "Heroes", "Resource Management", "Battles"],
+        pros: ["Distinctive theme", "Strategic progression", "Settlement development"],
+        cons: ["Progression can require time", "Multiple systems to manage"],
+        playerOpinion: "The Viking setting and settlement-building systems provide an interesting strategy experience.",
+        personalNote: "Add your favourite hero here.",
+        status: "Not specified"
+    },
 
-                <ul>
-                    ${game.features.map(feature =>
-                        `<li>${feature}</li>`
-                    ).join("")}
-                </ul>
+    {
+        id: "roblox",
+        name: "Roblox",
+        category: "Casual",
+        icon: "🧱",
+        developer: "Roblox Corporation",
+        type: "Gaming Platform",
+        description: "Roblox is an online platform containing experiences created by users. It offers many different genres rather than one single game.",
+        gameplay: "Explore user-created experiences involving adventure, simulation, racing, role-playing, obstacle courses and more.",
+        features: ["User-Created Experiences", "Multiplayer", "Avatar Customisation", "Different Genres", "Social Features"],
+        pros: ["Huge variety", "Creative possibilities", "Social gameplay"],
+        cons: ["Experience quality varies", "Some experiences include in-app purchases"],
+        playerOpinion: "Roblox stands out because every experience can offer a completely different type of gameplay.",
+        personalNote: "Add your favourite Roblox experiences here.",
+        status: "Not specified"
+    }
 
-            </section>
-
-
-            <section class="detail-section">
-
-                <h3>Strengths</h3>
-
-                <p>${game.strengths}</p>
-
-            </section>
-
-
-            <section class="detail-section">
-
-                <h3>Challenges</h3>
-
-                <p>${game.challenges}</p>
-
-            </section>
-
-
-            <section class="detail-section">
-
-                <h3>AD3Plays Review</h3>
-
-                <p>${game.review}</p>
-
-            </section>
-
-
-            <section class="detail-section">
-
-                <h3>Sample Achievements</h3>
-
-                <ul>
-                    ${game.achievements.map(achievement =>
-                        `<li>🏆 ${achievement}</li>`
-                    ).join("")}
-                </ul>
-
-            </section>
+];
 
 
-            <button
-                class="close-detail-btn"
-                onclick="closeGameDetails()">
+/* ==========================================
+   ELEMENT REFERENCES
+========================================== */
 
-                Close Details
+const gamesGrid = document.getElementById("gamesGrid");
+const searchInput = document.getElementById("searchInput");
+const categoryButtons = document.querySelectorAll(".filter-btn");
 
-            </button>
+const reviewsGrid = document.getElementById("reviewsGrid");
+const achievementsGrid = document.getElementById("achievementsGrid");
 
-        </div>
+const gameModal = document.getElementById("gameModal");
+const gameDetails = document.getElementById("gameDetails");
+const closeGameButton = document.getElementById("closeGameButton");
 
-    `;
-
-    modal.style.display = "flex";
-
-}
+const menuButton = document.getElementById("menuButton");
+const navLinks = document.getElementById("navLinks");
 
 
-// 5. CLOSE GAME DETAILS
+/* ==========================================
+   GAME CARDS
+========================================== */
 
-function closeGameDetails() {
+let activeCategory = "all";
+let searchText = "";
 
-    const modal = document.getElementById("gameModal");
+function displayGames() {
 
-    if (modal) {
+    const filteredGames = games.filter(game => {
 
-        modal.style.display = "none";
+        const matchesCategory =
+            activeCategory === "all" ||
+            game.category.toLowerCase() === activeCategory.toLowerCase();
+
+        const searchableText = (
+            game.name + " " +
+            game.category + " " +
+            game.description + " " +
+            game.type
+        ).toLowerCase();
+
+        const matchesSearch =
+            searchableText.includes(searchText);
+
+        return matchesCategory && matchesSearch;
+
+    });
+
+    if (!filteredGames.length) {
+
+        gamesGrid.innerHTML = `
+            <p class="no-games">
+                No games found. Try another search.
+            </p>
+        `;
+
+        return;
 
     }
 
-}
+    gamesGrid.innerHTML = filteredGames.map(game => `
 
+        <article class="game-card" data-game="${game.id}">
 
-// 6. GAME CARD CLICK EVENTS
+            <div class="game-card-top">
+                ${game.icon}
+            </div>
 
-if (gamesGrid) {
+            <div class="game-card-content">
 
-    gamesGrid.addEventListener("click", function(event) {
+                <h3>${game.name}</h3>
 
-        const button = event.target.closest(".details-btn");
+                <p>${game.type}</p>
 
-        if (!button) return;
+                <span class="game-category">
+                    ${game.category}
+                </span>
 
-        showGameDetails(button.dataset.game);
+                ${game.status === "COMPLETED"
+                    ? `<span class="game-badge">✓ COMPLETED</span>`
+                    : ""}
 
-    });
+            </div>
 
-}
+        </article>
 
-
-// 7. SEARCH FUNCTIONALITY
-
-if (searchInput) {
-
-    searchInput.addEventListener("input", function() {
-
-        const searchText =
-            this.value.toLowerCase().trim();
-
-        const filteredGames = games.filter(game => {
-
-            return (
-
-                game.name.toLowerCase().includes(searchText) ||
-
-                game.category.toLowerCase().includes(searchText) ||
-
-                game.description.toLowerCase().includes(searchText)
-
-            );
-
-        });
-
-        displayGames(filteredGames);
-
-    });
+    `).join("");
 
 }
 
 
-// 8. CATEGORY FILTERS
+/* ==========================================
+   GAME DETAILS POPUP
+===================================
+function openGameDetails(gameId) {
+
+    const game = games.find(item => item.id === gameId);
+
+    if (!game) return;
+
+    gameDetails.innerHTML = `
+
+        <div class="detail-header">
+
+            <div class="detail-icon">${game.icon}</div>
+
+            <h2>${game.name}</h2>
+
+            <p>${game.description}</p>
+
+        </div>
+
+
+        <section class="detail-section">
+
+            <h3>About the Game</h3>
+
+            <p>${game.description}</p>
+
+        </section>
+
+
+        <section class="detail-section">
+
+            <h3>Gameplay</h3>
+
+            <p>${game.gameplay}</p>
+
+        </section>
+
+
+        <section class="detail-section">
+
+            <h3>Main Features</h3>
+
+            <ul>
+                ${game.features.map(item => `<li>${item}</li>`).join("")}
+            </ul>
+
+        </section>
+
+
+        <section class="detail-section">
+
+            <h3>Game Information</h3>
+
+            <div class="detail-meta">
+
+                <div class="meta-box">
+                    <strong>DEVELOPER</strong>
+                    <span>${game.developer}</span>
+                </div>
+
+                <div class="meta-box">
+                    <strong>GENRE</strong>
+                    <span>${game.category}</span>
+                </div>
+
+                <div class="meta-box">
+                    <strong>GAME TYPE</strong>
+                    <span>${game.type}</span>
+                </div>
+
+                <div class="meta-box">
+                    <strong>STATUS</strong>
+                    <span>${game.status}</span>
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <section class="detail-section">
+
+            <h3>Strengths</h3>
+
+            <ul>
+                ${game.pros.map(item => `<li>${item}</li>`).join("")}
+            </ul>
+
+        </section>
+
+
+        <section class="detail-section">
+
+            <h3>Challenges</h3>
+
+            <ul>
+                ${game.cons.map(item => `<li>${item}</li>`).join("")}
+            </ul>
+
+        </section>
+
+
+        <section class="detail-section">
+
+            <h3>Sample Player Opinion</h3>
+
+            <span class="sample-label">SAMPLE OPINION</span>
+
+            <p>${game.playerOpinion}</p>
+
+        </section>
+
+
+        <section class="detail-section">
+
+            <h3>Personal Notes</h3>
+
+            <p>${game.personalNote}</p>
+
+        </section>
+
+    `;
+
+    gameModal.classList.add("show");
+
+    document.body.style.overflow = "hidden";
+
+}
+
+
+/*
+
+=========================================
+   CLOSE POPUP
+========================================== */
+
+function closeGameDetails() {
+
+    gameModal.classList.remove("show");
+
+    document.body.style.overflow = "";
+
+}
+
+closeGameButton.addEventListener("click", closeGameDetails);
+
+gameModal.addEventListener("click", function(event) {
+
+    if (event.target === gameModal) {
+        closeGameDetails();
+    }
+
+});
+
+document.addEventListener("keydown", function(event) {
+
+    if (event.key === "Escape") {
+        closeGameDetails();
+    }
+
+});
+
+
+/* ==========================================
+   GAME CARD CLICK
+========================================== */
+
+gamesGrid.addEventListener("click", function(event) {
+
+    const card = event.target.closest(".game-card");
+
+    if (!card) return;
+
+    openGameDetails(card.dataset.game);
+
+});
+
+
+/* ==========================================
+   SEARCH
+========================================== */
+
+searchInput.addEventListener("input", function() {
+
+    searchText = this.value.toLowerCase().trim();
+
+    displayGames();
+
+});
+
+
+/* ==========================================
+   CATEGORY FILTERS
+========================================== */
 
 categoryButtons.forEach(button => {
 
     button.addEventListener("click", function() {
 
-        const category = this.dataset.category;
+        activeCategory = this.dataset.category.toLowerCase();
 
-        let filteredGames;
-
-        if (category === "All") {
-
-            filteredGames = games;
-
-        } else {
-
-            filteredGames = games.filter(game =>
-                game.category === category
-            );
-
-        }
-
-        displayGames(filteredGames);
-
-        // Active button styling
-
-        categoryButtons.forEach(btn =>
-            btn.classList.remove("active")
-        );
+        categoryButtons.forEach(item => {
+            item.classList.remove("active");
+        });
 
         this.classList.add("active");
 
-        // Reset search
-
-        if (searchInput) {
-            searchInput.value = "";
-        }
+        displayGames();
 
     });
 
 });
 
 
-// 9. MOBILE NAVIGATION
+/* ==========================================
+   REVIEWS
+========================================== */
 
-const menuButton =
-    document.getElementById("menuButton");
+function displayReviews() {
 
-const navLinks =
-    document.getElementById("navLinks");
+    const selectedReviews = [
+        games.find(game => game.id === "minecraft"),
+        games.find(game => game.id === "payback-2"),
+        games.find(game => game.id === "subway-surfers"),
+        games.find(game => game.id === "project-igi"),
+        games.find(game => game.id === "chess"),
+        games.find(game => game.id === "ninja-arashi")
+    ];
 
+    reviewsGrid.innerHTML = selectedReviews.map((game, index) => `
 
-if (menuButton && navLinks) {
+        <article class="review-card">
 
-    menuButton.addEventListener("click", function() {
+            <h3>${game.icon} ${game.name}</h3>
 
-        navLinks.classList.toggle("active");
+            <span class="sample-label">SAMPLE REVIEW</span>
 
-    });
+            <p>${game.playerOpinion}</p>
+
+            <div class="review-rating">
+                ${["9/10", "8.5/10", "8/10", "8.5/10", "9/10", "8/10"][index]}
+            </div>
+
+        </article>
+
+    `).join("");
 
 }
 
 
-// Close mobile navigation after selecting a link
+/* ==========================================
+   ACHIEVEMENTS
+========================================== */
 
-if (navLinks) {
+function displayAchievements() {
 
-    navLinks.querySelectorAll("a").forEach(link => {
+    achievementsGrid.innerHTML = `
 
-        link.addEventListener("click", function() {
+        <article class="achievement-card">
 
-            navLinks.classList.remove("active");
+            <div class="achievement-icon">🏆</div>
 
-        });
+            <h3>Payback 2 Completed</h3>
 
-    });
+            <p>Game completion confirmed.</p>
+
+        </article>
+
+
+        <article class="achievement-card">
+
+            <div class="achievement-icon">🚆</div>
+
+            <h3>Subway Surfers Record</h3>
+
+            <p>Personal high score: Not entered yet.</p>
+
+        </article>
+
+
+        <article class="achievement-card">
+
+            <div class="achievement-icon">🎮</div>
+
+            <h3>Gaming Collection</h3>
+
+            <p>${games.length} games currently listed in AD3Plays.</p>
+
+        </article>
+
+    `;
 
 }
+/* ==========================================
+   MOBILE NAVIGATION
+========================================== */
 
+menuButton.addEventListener("click", function() {
 
-// 10. MODAL OUTSIDE CLICK
+    const isOpen = navLinks.classList.toggle("active");
 
-document.addEventListener("click", function(event) {
+    menuButton.classList.toggle("active");
 
-    const modal = document.getElementById("gameModal");
+    menuButton.setAttribute("aria-expanded", isOpen);
 
-    if (modal && event.target === modal) {
+});
 
-        closeGameDetails();
+navLinks.querySelectorAll("a").forEach(link => {
 
-    }
+    link.addEventListener("click", function() {
+
+        navLinks.classList.remove("active");
+
+        menuButton.classList.remove("active");
+
+        menuButton.setAttribute("aria-expanded", "false");
+
+    });
 
 });
 
 
-// 11. WEBSITE STATISTICS
-
-function updateStatistics() {
-
-    const gameCount =
-        document.getElementById("gameCount");
-
-    const reviewCount =
-        document.getElementById("reviewCount");
-
-    const achievementCount =
-        document.getElementById("achievementCount");
-
-
-    if (gameCount) {
-
-        gameCount.textContent = games.length;
-
-    }
-
-    if (reviewCount) {
-
-        reviewCount.textContent = games.length;
-
-    }
-
-    if (achievementCount) {
-
-        const totalAchievements = games.reduce(
-            (total, game) =>
-                total + game.achievements.length,
-            0
-        );
-
-        achievementCount.textContent =
-            totalAchievements;
-
-    }
-
-}
-
-
-// 12. INITIALIZE WEBSITE
-
-displayGames(games);
-
-updateStatistics();
-
-console.log(
-    "AD3Plays Purple Edition loaded successfully!"
-);
-// ==========================================
-// SCROLL-BASED COLOUR TRANSITION
-// ==========================================
+/* ==========================================
+   SCROLL COLOUR TRANSITION
+   RED → PINK → MAGENTA → VIOLET → PURPLE
+========================================== */
 
 const root = document.documentElement;
+
+const colourStops = [
+    [255, 53, 77],
+    [255, 62, 138],
+    [217, 70, 239],
+    [168, 85, 247],
+    [124, 58, 237]
+];
 
 function updateThemeOnScroll() {
 
@@ -780,25 +783,50 @@ function updateThemeOnScroll() {
         document.documentElement.scrollHeight - window.innerHeight;
 
     const progress = maxScroll > 0
-        ? window.scrollY / maxScroll
+        ? Math.min(1, Math.max(0, window.scrollY / maxScroll))
         : 0;
 
-    // Red -> Magenta -> Violet -> Purple
+    const scaledProgress = progress * (colourStops.length - 1);
 
-    const hue = 355 + (progress * 65);
+    const index = Math.floor(scaledProgress);
 
-    root.style.setProperty(
-        "--accent",
-        `hsl(${hue}, 100%, 62%)`
+    const fraction = scaledProgress - index;
+
+    const first = colourStops[index];
+
+    const second = colourStops[Math.min(index + 1, colourStops.length - 1)];
+
+    const rgb = first.map((value, i) =>
+        Math.round(value + (second[i] - value) * fraction)
     );
 
-    root.style.setProperty(
-        "--accent-light",
-        `hsl(${hue}, 100%, 78%)`
-    );
+    const accent = `rgb(${rgb.join(",")})`;
+
+    const light = `rgb(${rgb.map(value =>
+        Math.min(255, Math.round(value + (255 - value) * 0.35))
+    ).join(",")})`;
+
+    root.style.setProperty("--accent", accent);
+
+    root.style.setProperty("--accent-light", light);
 
 }
 
 window.addEventListener("scroll", updateThemeOnScroll);
 
+window.addEventListener("resize", updateThemeOnScroll);
+
+
+/* ==========================================
+   INITIALIZE WEBSITE
+========================================== */
+
+displayGames();
+
+displayReviews();
+
+displayAchievements();
+
 updateThemeOnScroll();
+
+console.log("AD3Plays loaded successfully!");
