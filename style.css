@@ -872,11 +872,9 @@ section {
 }
 
 @media (max-width: 360px) {
-
     .game-grid {
         grid-template-columns: 1fr;
     }
-
    }ion: absolute;
         top: 72px;
         left: 0;
@@ -935,7 +933,6 @@ section {
 }
 
 @media (max-width: 600px) {
-
     .navbar {
         padding: 0 6%;
     }
