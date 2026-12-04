@@ -1,45 +1,121 @@
 <!DOCTYPE html>
-<html>
-
+<html lang="en">
 <head>
-    <title>AD3Plays - Gaming World</title>
-    <link rel="stylesheet" href="style.css">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#101018">
+  <meta name="description" content="AD3Plays — a personal gaming collection, reviews and achievements.">
+  <title>AD3Plays | My Gaming Universe</title>
+  <link rel="stylesheet" href="style.css">
 </head>
-
 <body>
+  <nav class="navbar">
+    <a class="logo" href="#home">AD3<span>Plays</span></a>
+    <button class="menu-toggle" id="menuToggle" aria-label="Toggle navigation" aria-expanded="false">☰</button>
+    <div class="nav-links" id="navLinks">
+      <a href="#home">Home</a><a href="#games">My Games</a>
+      <a href="#achievements">Achievements</a><a href="#reviews">Reviews</a><a href="#about">About</a>
+    </div>
+  </nav>
 
-    <nav>
-        <h2>AD3Plays</h2>
-        <a href="#">Home</a>
-        <a href="#">Games</a>
-        <a href="#">About</a>
-    </nav>
+  <header class="hero" id="home">
+    <div class="hero-content">
+      <p class="eyebrow">WELCOME TO MY GAMING UNIVERSE</p>
+      <h1>PLAY. EXPLORE.<br><span>LEVEL UP.</span></h1>
+      <p class="hero-copy">A collection of the games I've played, the worlds I've explored and the memories I've made.</p>
+      <a class="button primary" href="#games">Explore my games <span>→</span></a>
+    </div>
+    <div class="hero-mark" aria-hidden="true"><span>AD3</span><b>PLAYS</b><i>✦</i></div>
+  </header>
 
-    <header>
-        <h1>WELCOME TO AD3PLAYS</h1>
-        <p>Enter the world of gaming!</p>
-        <button>Explore Games</button>
-    </header>
-
-    <section>
-        <h2>Featured Games</h2>
-
-        <div>
-            <h3>Action Games</h3>
-            <p>Experience thrilling adventures.</p>
-        </div>
-
-        <div>
-            <h3>Racing Games</h3>
-            <p>Feel the speed and excitement.</p>
-        </div>
-
-        <div>
-            <h3>Adventure Games</h3>
-            <p>Discover new worlds.</p>
-        </div>
-
+  <main>
+    <section class="stats wrap" aria-label="Gaming statistics">
+      <article class="stat-card"><span class="stat-icon">🎮</span><strong id="gameCount">6</strong><span>Games in collection</span></article>
+      <article class="stat-card"><span class="stat-icon">⭐</span><strong id="reviewCount">0</strong><span>Personal reviews</span></article>
+      <article class="stat-card"><span class="stat-icon">🏆</span><strong id="achievementCount">0</strong><span>Achievements logged</span></article>
     </section>
 
+    <section class="section wrap" id="games">
+      <div class="section-heading">
+        <p class="eyebrow">THE COLLECTION</p><h2>Games I've Played</h2>
+        <p>Browse the games in my collection. More titles will be added as the adventure continues.</p>
+      </div>
+      <div class="game-tools">
+        <label class="search-box"><span>⌕</span><input id="gameSearch" type="search" placeholder="Search games..." aria-label="Search games"></label>
+        <div class="filters" id="filters">
+          <button class="filter-btn active" data-filter="All">All</button>
+          <button class="filter-btn" data-filter="Action">Action</button>
+          <button class="filter-btn" data-filter="Strategy">Strategy</button>
+          <button class="filter-btn" data-filter="Adventure">Adventure</button>
+          <button class="filter-btn" data-filter="Board">Board</button>
+        </div>
+      </div>
+      <div class="game-grid" id="gameContainer" aria-live="polite"></div>
+      <p class="empty-state hidden" id="noGames">No games match your search.</p>
+    </section>
+
+    <section class="section dark-section" id="achievements">
+      <div class="wrap">
+        <div class="section-heading">
+          <p class="eyebrow">MILESTONES & MOMENTS</p><h2>Ranks & Achievements</h2>
+          <p>My personal records, milestones and memorable victories.</p>
+        </div>
+        <div class="achievement-grid" id="achievementContainer"></div>
+        <form class="entry-form" id="achievementForm">
+          <h3>Add an achievement</h3>
+          <div class="form-row">
+            <input id="achievementTitle" type="text" placeholder="Achievement or rank" maxlength="70" required>
+            <input id="achievementGame" type="text" placeholder="Game name" maxlength="50" required>
+          </div>
+          <textarea id="achievementNote" placeholder="Add a short detail (optional)" maxlength="180"></textarea>
+          <button class="button primary" type="submit">Save achievement</button>
+          <p class="form-note">Entries are saved in this browser only until you add them to the website's data.</p>
+        </form>
+      </div>
+    </section>
+
+    <section class="section wrap" id="reviews">
+      <div class="section-heading">
+        <p class="eyebrow">MY TAKE</p><h2>Gaming Reviews</h2>
+        <p>Personal ratings and thoughts about the games I've experienced.</p>
+      </div>
+      <div class="review-grid" id="reviewContainer"></div>
+      <form class="entry-form light-form" id="reviewForm">
+        <h3>Write a review</h3>
+        <div class="form-row">
+          <input id="reviewGame" type="text" placeholder="Game name" maxlength="50" required>
+          <select id="reviewRating" aria-label="Rating">
+            <option value="5">5 / 5 — Excellent</option><option value="4">4 / 5 — Great</option>
+            <option value="3">3 / 5 — Good</option><option value="2">2 / 5 — Fair</option>
+            <option value="1">1 / 5 — Poor</option>
+          </select>
+        </div>
+        <textarea id="reviewText" placeholder="What did you think of the game?" maxlength="500" required></textarea>
+        <button class="button primary" type="submit">Save review</button>
+        <p class="form-note">Reviews entered here are stored locally in this browser; they are not automatically published for everyone.</p>
+      </form>
+    </section>
+
+    <section class="section about-section" id="about">
+      <div class="wrap about-inner">
+        <div><p class="eyebrow">THE PLAYER BEHIND THE PROFILE</p><h2>About AD3Plays</h2></div>
+        <p>AD3Plays is my personal gaming space — a place to keep track of games I've played, share honest reviews and record achievements. This collection will grow as I discover more games and create new memories.</p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <a class="logo" href="#home">AD3<span>Plays</span></a>
+    <p>Gaming is more than playing. It's the experience.</p>
+    <small>© <span id="year"></span> AD3Plays</small>
+  </footer>
+
+  <div class="modal hidden" id="gameModal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <div class="modal-panel">
+      <button class="modal-close" id="closeModal" aria-label="Close details">×</button>
+      <div id="modalDetails"></div>
+    </div>
+  </div>
+  <script src="script.js"></script>
 </body>
 </html>
