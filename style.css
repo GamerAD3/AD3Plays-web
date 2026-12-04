@@ -1,0 +1,90 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    background-color: #101018;
+    color: white;
+    font-family: Arial, sans-serif;
+    margin: 0;
+}
+
+/* Navigation */
+
+nav {
+    background-color: #191923;
+    padding: 20px;
+    display: flex;
+    align-items: center;
+    gap: 30px;
+}
+
+nav h2 {
+    color: #ff4655;
+    margin-right: auto;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+}
+
+/* Welcome section */
+
+header {
+    padding: 90px 20px;
+    text-align: center;
+    background: linear-gradient(
+        135deg,
+        #191923,
+        #35151d
+    );
+}
+
+header h1 {
+    color: #ff4655;
+    font-size: 40px;
+}
+
+header p {
+    color: #cccccc;
+    font-size: 18px;
+}
+
+button {
+    background-color: #ff4655;
+    color: white;
+    border: none;
+    padding: 14px 25px;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+/* Featured games */
+
+section {
+    padding: 40px 20px;
+    text-align: center;
+}
+
+section h2 {
+    color: #ff4655;
+}
+
+section div {
+    background-color: #191923;
+    padding: 25px;
+    margin: 15px auto;
+    max-width: 500px;
+    border-radius: 10px;
+    transition: 0.3s;
+}
+
+section div:hover {
+    transform: scale(1.03);
+    background-color: #292936;
+}
+
+section h3 {
+    color: #ff4655;
+}
