@@ -708,3 +708,37 @@ updateStatistics();
 console.log(
     "AD3Plays Purple Edition loaded successfully!"
 );
+// ==========================================
+// SCROLL-BASED COLOUR TRANSITION
+// ==========================================
+
+const root = document.documentElement;
+
+function updateThemeOnScroll() {
+
+    const maxScroll =
+        document.documentElement.scrollHeight - window.innerHeight;
+
+    const progress = maxScroll > 0
+        ? window.scrollY / maxScroll
+        : 0;
+
+    // Red -> Magenta -> Violet -> Purple
+
+    const hue = 355 + (progress * 65);
+
+    root.style.setProperty(
+        "--accent",
+        `hsl(${hue}, 100%, 62%)`
+    );
+
+    root.style.setProperty(
+        "--accent-light",
+        `hsl(${hue}, 100%, 78%)`
+    );
+
+}
+
+window.addEventListener("scroll", updateThemeOnScroll);
+
+updateThemeOnScroll();
