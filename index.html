@@ -1,99 +1,248 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="theme-color" content="#171326">
-  <meta name="description" content="AD3Plays — a read-only gaming collection with game guides, reviews and demo achievements.">
-  <title>AD3Plays | My Gaming Universe</title>
-  <link rel="stylesheet" href="style.css">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>AD3Plays | Gaming Universe</title>
+
+    <meta name="description"
+        content="Explore the AD3Plays gaming universe. Discover games, gameplay, reviews and achievements.">
+
+    <link rel="stylesheet" href="style.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Space+Grotesk:wght@400;500;600;700&display=swap"
+        rel="stylesheet">
 </head>
+
 <body>
-  <nav class="navbar">
-    <a class="logo" href="#home">AD3<span>Plays</span></a>
-    <button class="menu-toggle" id="menuToggle" aria-label="Toggle navigation" aria-expanded="false">☰</button>
-    <div class="nav-links" id="navLinks">
-      <a href="#home">Home</a><a href="#games">My Games</a>
-      <a href="#achievements">Achievements</a><a href="#reviews">Reviews</a><a href="#about">About</a>
-    </div>
-  </nav>
 
-  <header class="hero" id="home">
-    <div class="hero-content">
-      <p class="eyebrow">WELCOME TO MY GAMING UNIVERSE</p>
-      <h1>PLAY. EXPLORE.<br><span>LEVEL UP.</span></h1>
-      <p class="hero-copy">A collection of the games I've played, the worlds I've explored and the memories I've made.</p>
-      <a class="button primary" href="#games">Explore my games <span>→</span></a>
-    </div>
-    <div class="hero-mark" aria-hidden="true"><span>AD3</span><b>PLAYS</b><i>✦</i></div>
-  </header>
+    <!-- NAVIGATION -->
 
-  <main>
-    <section class="stats wrap" aria-label="Gaming statistics">
-      <article class="stat-card"><span class="stat-icon">🎮</span><strong id="gameCount">6</strong><span>Games in collection</span></article>
-      <article class="stat-card"><span class="stat-icon">⭐</span><strong id="reviewCount">0</strong><span>Personal reviews</span></article>
-      <article class="stat-card"><span class="stat-icon">🏆</span><strong id="achievementCount">0</strong><span>Achievements logged</span></article>
-    </section>
+    <nav class="navbar">
 
-    <section class="section wrap" id="games">
-      <div class="section-heading">
-        <p class="eyebrow">THE COLLECTION</p><h2>Games I've Played</h2>
-        <p>Browse the games in my collection. More titles will be added as the adventure continues.</p>
-      </div>
-      <div class="game-tools">
-        <label class="search-box"><span>⌕</span><input id="gameSearch" type="search" placeholder="Search games..." aria-label="Search games"></label>
-        <div class="filters" id="filters">
-          <button class="filter-btn active" data-filter="All">All</button>
-          <button class="filter-btn" data-filter="Action">Action</button>
-          <button class="filter-btn" data-filter="Strategy">Strategy</button>
-          <button class="filter-btn" data-filter="Adventure">Adventure</button>
-          <button class="filter-btn" data-filter="Board">Board</button>
+        <a href="#home" class="logo">
+            AD3<span>PLAYS</span>
+        </a>
+
+        <button class="menu-button" id="menuButton" aria-label="Open menu">
+            ☰
+        </button>
+
+        <div class="nav-links" id="navLinks">
+            <a href="#home">Home</a>
+            <a href="#games">Games</a>
+            <a href="#statistics">Statistics</a>
+            <a href="#about">About</a>
         </div>
-      </div>
-      <div class="game-grid" id="gameContainer" aria-live="polite"></div>
-      <p class="empty-state hidden" id="noGames">No games match your search.</p>
-    </section>
 
-    <section class="section dark-section" id="achievements">
-      <div class="wrap">
-        <div class="section-heading">
-          <p class="eyebrow">MILESTONES & MOMENTS</p><h2>Ranks & Achievements</h2>
-          <p>A few sample milestones to show how a gaming profile can look.</p>
+    </nav>
+
+
+    <!-- HERO SECTION -->
+
+    <header class="hero" id="home">
+
+        <div class="hero-content">
+
+            <div class="hero-tag">
+                THE ULTIMATE GAMING COLLECTION
+            </div>
+
+            <h1>
+                ENTER THE<br>
+                <span>GAMING UNIVERSE</span>
+            </h1>
+
+            <p>
+                Discover adventures, explore challenges, revisit
+                achievements and experience the world of gaming.
+            </p>
+
+            <a href="#games" class="primary-button">
+                EXPLORE GAMES →
+            </a>
+
         </div>
-        <div class="achievement-grid" id="achievementContainer"></div>
-        <p class="demo-disclaimer">Demo profile content for this practice website. These are sample milestones, not verified personal records.</p>
-      </div>
+
+        <div class="hero-decoration">
+            <div class="glow-circle"></div>
+            <div class="hero-symbol">🎮</div>
+        </div>
+
+    </header>
+
+
+    <!-- STATISTICS -->
+
+    <section class="statistics" id="statistics">
+
+        <div class="stat-box">
+            <span class="stat-icon">🎮</span>
+            <h2 id="gameCount">0</h2>
+            <p>Games</p>
+        </div>
+
+        <div class="stat-box">
+            <span class="stat-icon">⭐</span>
+            <h2 id="reviewCount">0</h2>
+            <p>Sample Reviews</p>
+        </div>
+
+        <div class="stat-box">
+            <span class="stat-icon">🏆</span>
+            <h2 id="achievementCount">0</h2>
+            <p>Sample Achievements</p>
+        </div>
+
     </section>
 
-    <section class="section wrap" id="reviews">
-      <div class="section-heading">
-        <p class="eyebrow">MY TAKE</p><h2>Gaming Reviews</h2>
-        <p>A sample editorial take on each game — created for this practice website.</p>
-      </div>
-      <div class="review-grid" id="reviewContainer"></div>
-      <p class="demo-disclaimer">Sample editorial reviews created for the AD3Plays design demo.</p>
-    </section>
 
-    <section class="section about-section" id="about">
-      <div class="wrap about-inner">
-        <div><p class="eyebrow">THE PLAYER BEHIND THE PROFILE</p><h2>About AD3Plays</h2></div>
-        <p>AD3Plays is my personal gaming space — a place to keep track of games I've played, share honest reviews and record achievements. This collection will grow as I discover more games and create new memories.</p>
-      </div>
-    </section>
-  </main>
+    <!-- GAMES SECTION -->
 
-  <footer class="footer">
-    <a class="logo" href="#home">AD3<span>Plays</span></a>
-    <p>Gaming is more than playing. It's the experience.</p>
-    <small>© <span id="year"></span> AD3Plays</small>
-  </footer>
+    <main>
 
-  <div class="modal hidden" id="gameModal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
-    <div class="modal-panel">
-      <button class="modal-close" id="closeModal" aria-label="Close details">×</button>
-      <div id="modalDetails"></div>
+        <section class="games-section" id="games">
+
+            <div class="section-heading">
+
+                <span class="section-label">MY COLLECTION</span>
+
+                <h2>EXPLORE <span>GAMES</span></h2>
+
+                <p>
+                    Every game has a story. Choose one and explore it.
+                </p>
+
+            </div>
+
+
+            <!-- SEARCH -->
+
+            <div class="game-controls">
+
+                <div class="search-box">
+                    <span>🔍</span>
+
+                    <input
+                        type="text"
+                        id="searchInput"
+                        placeholder="Search your favourite game..."
+                    >
+                </div>
+
+            </div>
+
+
+            <!-- CATEGORY FILTERS -->
+
+            <div class="filter-buttons">
+
+                <button class="filter-btn active" data-category="all">
+                    All Games
+                </button>
+
+                <button class="filter-btn" data-category="Adventure">
+                    Adventure
+                </button>
+
+                <button class="filter-btn" data-category="Action">
+                    Action
+                </button>
+
+                <button class="filter-btn" data-category="Strategy">
+                    Strategy
+                </button>
+
+            </div>
+
+
+            <!-- JAVASCRIPT WILL LOAD GAME CARDS HERE -->
+
+            <div class="game-grid" id="gamesGrid">
+
+                <p class="loading-message">
+                    Loading games...
+                </p>
+
+            </div>
+
+        </section>
+
+
+        <!-- ABOUT SECTION -->
+
+        <section class="about-section" id="about">
+
+            <div class="about-content">
+
+                <span class="section-label">ABOUT THE PROJECT</span>
+
+                <h2>MORE THAN JUST <span>GAMES</span></h2>
+
+                <p>
+                    AD3Plays is a personal gaming showcase created
+                    to explore games, their gameplay, features,
+                    challenges and memorable moments.
+                </p>
+
+                <p>
+                    This collection will continue growing with
+                    more games, new discoveries and gaming content.
+                </p>
+
+                <div class="about-badge">
+                    🎮 BUILT FOR GAMERS
+                </div>
+
+            </div>
+
+        </section>
+
+    </main>
+
+
+    <!-- GAME DETAILS POPUP -->
+
+    <div class="game-modal" id="gameModal">
+
+        <div class="modal-content" id="modalContent">
+            <!-- Game details are inserted by JavaScript -->
+        </div>
+
     </div>
-  </div>
-  <script src="script.js"></script>
+
+
+    <!-- FOOTER -->
+
+    <footer>
+
+        <div class="footer-logo">
+            AD3<span>PLAYS</span>
+        </div>
+
+        <p>
+            Explore. Play. Achieve. Repeat.
+        </p>
+
+        <p class="copyright">
+            © 2026 AD3Plays. Gaming showcase and personal project.
+        </p>
+
+        <p class="demo-note">
+            Reviews and achievements shown are sample demonstration content.
+        </p>
+
+    </footer>
+
+
+    <!-- JAVASCRIPT -->
+
+    <script src="script.js"></script>
+
 </body>
 </html>
