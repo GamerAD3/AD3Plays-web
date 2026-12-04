@@ -1,7 +1,7 @@
 /* ==========================================
    AD3PLAYS - GAME DATABASE
 ========================================== */
-
+alert("AD3Plays JavaScript is working!");
 const games = [
 
     {
